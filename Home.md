@@ -14,10 +14,10 @@ Skorzystaj ze skryptu install.sh aby zainstalowa napi i subotage. Domyslnie skry
 
 Przyklad instalacji do sciezek innych niz domyslne (**zawsze uzywaj sciezek absolutnych - nigdy relatywnych**)
 
-	`$ install.sh --bindir /bin --shareddir /shared`
+	$ install.sh --bindir /bin --shareddir /shared
 	- zainstaluje napi.sh & subotage.sh w /bin oraz napi_common.sh w /shared/napi
 albo
-	`$ install.sh --shareddir /my/custom/directory`
+	$ install.sh --shareddir /my/custom/directory
 	- zainstaluje napi.sh & subotage.sh w /usr/bin (domyslna sciezka) oraz napi_common.sh w /my/custom/directory/napi
 
 ## Reczna
@@ -28,23 +28,23 @@ napi.sh & subotage.sh dziela wspolny kod z biblioteki napi_common.sh, przez co o
 
 Znajdz zmienna NAPI_COMMON_PATH
 
-    `38	
+    38	
     39	# verify presence of the napi_common library
-    40	declare -r NAPI_COMMON_PATH=`
+    40	declare -r NAPI_COMMON_PATH=
 
 .. i ustaw jej wartosc jako: "/usr/shared/napi"
 
-    `38	
+    38	
     39	# verify presence of the napi_common library
-    40	declare -r NAPI_COMMON_PATH="/usr/shared/napi"`
+    40	declare -r NAPI_COMMON_PATH="/usr/shared/napi"
 
 2. Skopiuj napi.sh & subotage.sh do /usr/bin:
 
-	`$ cp -v napi.sh subotage.sh /usr/bin``
+	`$ cp -v napi.sh subotage.sh /usr/bin`
 
 3. Utworz katalog /usr/shared/napi oraz skopiuj do niego biblioteke napi_common.sh
 
-	`$ mkdir -p /usr/shared/napi
-	$ cp -v napi_common.sh /usr/shared/napi`
+	$ mkdir -p /usr/shared/napi
+	$ cp -v napi_common.sh /usr/shared/napi
 
 Skrypt w tym momencie zostal zainstalowany. Jezeli wywolujac napi.sh --help widzisz tekst pomocy to znaczy, ze wszystko jest ok.
