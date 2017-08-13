@@ -17,11 +17,5 @@ Kazda pomoc sie liczy.
 - zawsze konwertuj taby na spacje
 - uzywaj unixowych koncow linii
 
-
-# Nazewnictwo
-- kazda zmienna globalna powinna byc poprzedzona prefixem "g_"
-- usuwaj zmienne globalne jezeli juz ich nie potrzebujesz (unset)
-- komentarze, nazwy funkcji i zmiennych tylko w jezyku angielskim
-- konwencja nazewnictwa funkcji jest nastepujaca: <czasownik>_<rzeczownik>. Przykladowo, poprawnie: get_time(), blednie: time_get()
-
-
+# Coding style
+TBD
